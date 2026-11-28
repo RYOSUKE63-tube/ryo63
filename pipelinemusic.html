@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090b12">
+    <a class="brand" href="#top">
+  <img src="image/pipeline-music-store.jpg" alt="PIPELINE MUSIC STORE">
+</a>
+    <title>PIPELINE MUSIC STORE | 音楽を、手元に。</title>
+    <link rel="stylesheet" href="css/pipelinemusic.css">
+  </head>
+  <body>
+    <div class="demo">
+      <b>PORTFOLIO DEMO</b>　このサイトは架空の通販デモです。決済・注文情報の送信は行いません。
+    </div>
+    <header class="wrap nav">
+      <a class="brand" href="#top">PIPELINE <span>♪</span> MUSIC STORE</a>
+      <nav class="nav-links">
+        <a href="#shop">STORE</a><a href="#artists">ARTISTS</a><a href="#about">ABOUT</a>
+      </nav>
+      <button class="cart-button" id="openCart" aria-label="カートを開く">
+        BAG <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </header>
+    <main id="top">
+      <section class="wrap hero">
+        <div class="eyebrow">A home for the songs you love</div>
+        <h1>
+          音楽を、<em>手元に。</em>
+        </h1>
+        <p>NEON CIRCUIT、One Forest Melody、そして二つの世界が交わる音楽。お気に入りの一枚を見つけてください。</p>
+        <div class="hero-meta">
+          <span class="pill">NEON CIRCUIT</span><span class="pill">One Forest Melody</span><span class="pill">COLLABORATION</span>
+        </div>
+      </section>
+      <section class="wrap" id="shop">
+        <div class="section-head">
+          <div>
+            <h2>音楽を選ぶ</h2>
+            <p>シングルとアルバムから、お気に入りの一枚を。</p>
+          </div>
+        </div>
+        <div class="filters" role="group" aria-label="アーティストで絞り込む">
+          <button class="filter active" data-filter="all">すべて</button>
+          <button class="filter" data-filter="neon">NEON CIRCUIT</button>
+          <button class="filter" data-filter="forest">One Forest Melody</button>
+          <button class="filter" data-filter="collab">NEON CIRCUIT×ONE FOREST MELODY</button>
+        </div>
+        <div class="product-grid" id="products">
+          <article class="product" data-group="forest" data-id="ofm-single-01" data-title="グミ恋物語" data-artist="One Forest Melody" data-price="1200" data-cover="cover-ofm" style="--art-a:#cf8eaa;--art-b:#584a82">
+            <div class="cover cover-ofm">
+              <img class="product-jacket" src="image/gumi.jpg" alt="グミ恋物語のジャケット" loading="lazy">
+              <span class="cover-label">SINGLE</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">One Forest Melody · SINGLE</div>
+              <h3 class="product-name">グミ恋物語</h3>
+              <div class="product-note">シングル</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥1,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="forest" data-id="ofm-single-02" data-title="シュガー・ハート・パレード" data-artist="One Forest Melody" data-price="1200" data-cover="cover-ofm" style="--art-a:#e4ad7d;--art-b:#80506f">
+            <div class="cover cover-ofm">
+              <img class="product-jacket" src="image/sugar.jpg" alt="シュガー・ハート・パレードのジャケット" loading="lazy">
+              <span class="cover-label">SINGLE</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">One Forest Melody · SINGLE</div>
+              <h3 class="product-name">シュガー・ハート・パレード</h3>
+              <div class="product-note">シングル</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥1,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="forest" data-id="ofm-single-03" data-title="トッピンぎゅ〜！/亡くした記憶" data-artist="One Forest Melody" data-price="1200" data-cover="cover-ofm" style="--art-a:#ed7390;--art-b:#57395f">
+            <div class="cover cover-ofm">
+              <img class="product-jacket" src="image/toppin.jpg" alt="トッピンぎゅ〜！/亡くした記憶のジャケット" loading="lazy">
+              <span class="cover-label">SINGLE</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">One Forest Melody · SINGLE</div>
+              <h3 class="product-name">トッピンぎゅ〜！/亡くした記憶</h3>
+              <div class="product-note">シングル</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥1,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="forest" data-id="ofm-single-04" data-title="Stay With Me" data-artist="One Forest Melody" data-price="1200" data-cover="cover-ofm" style="--art-a:#84bdba;--art-b:#455f80">
+            <div class="cover cover-ofm">
+              <img class="product-jacket" src="image/stay.jpg" alt="Stay With Meのジャケット" loading="lazy">
+              <span class="cover-label">SINGLE</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">One Forest Melody · SINGLE</div>
+              <h3 class="product-name">Stay With Me</h3>
+              <div class="product-note">シングル</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥1,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="forest" data-id="ofm-single-05" data-title="Tokyo Lights" data-artist="One Forest Melody" data-price="1200" data-cover="cover-ofm" style="--art-a:#f2b46c;--art-b:#69435c">
+            <div class="cover cover-ofm">
+              <img class="product-jacket" src="image/tokyolights.jpg" alt="Tokyo Lightsのジャケット" loading="lazy">
+              <span class="cover-label">SINGLE</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">One Forest Melody · SINGLE</div>
+              <h3 class="product-name">Tokyo Lights</h3>
+              <div class="product-note">シングル</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥1,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="forest" data-id="ofm-single-06" data-title="ミルクメモリー" data-artist="One Forest Melody" data-price="1200" data-cover="cover-ofm" style="--art-a:#a8ced0;--art-b:#53668a">
+            <div class="cover cover-ofm">
+              <img class="product-jacket" src="image/milk.jpg" alt="ミルクメモリーのジャケット" loading="lazy">
+              <span class="cover-label">SINGLE</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">One Forest Melody · SINGLE</div>
+              <h3 class="product-name">ミルクメモリー</h3>
+              <div class="product-note">シングル</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥1,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="forest" data-id="ofm-single-07" data-title="約束のない夜" data-artist="One Forest Melody" data-price="1200" data-cover="cover-ofm" style="--art-a:#d7776d;--art-b:#563b71">
+            <div class="cover cover-ofm">
+              <img class="product-jacket" src="image/yakusoku.jpg" alt="約束のない夜のジャケット" loading="lazy">
+              <span class="cover-label">SINGLE</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">One Forest Melody · SINGLE</div>
+              <h3 class="product-name">約束のない夜</h3>
+              <div class="product-note">シングル</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥1,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="forest" data-id="ofm-single-08" data-title="有頂天パーティー" data-artist="One Forest Melody" data-price="1200" data-cover="cover-ofm" style="--art-a:#f1d28f;--art-b:#d77c6a">
+            <div class="cover cover-ofm">
+              <img class="product-jacket" src="image/uchoten.jpg" alt="有頂天パーティーのジャケット" loading="lazy">
+              <span class="cover-label">SINGLE</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">One Forest Melody · SINGLE</div>
+              <h3 class="product-name">有頂天パーティー</h3>
+              <div class="product-note">シングル</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥1,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="forest" data-id="ofm-single-09" data-title="ヤミツキ！" data-artist="One Forest Melody" data-price="1200" data-cover="cover-ofm" style="--art-a:#8f74b6;--art-b:#302a53">
+            <div class="cover cover-ofm">
+              <img class="product-jacket" src="image/yamitsuki.jpg" alt="ヤミツキ！のジャケット" loading="lazy">
+              <span class="cover-label">SINGLE</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">One Forest Melody · SINGLE</div>
+              <h3 class="product-name">ヤミツキ！</h3>
+              <div class="product-note">シングル</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥1,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="forest" data-id="ofm-single-10" data-title="夏の終わりに" data-artist="One Forest Melody" data-price="1200" data-cover="cover-ofm" style="--art-a:#f08c70;--art-b:#4f4875">
+            <div class="cover cover-ofm">
+              <img class="product-jacket" src="image/natsunoowari.jpg" alt="夏の終わりにのジャケット" loading="lazy">
+              <span class="cover-label">SINGLE</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">One Forest Melody · SINGLE</div>
+              <h3 class="product-name">夏の終わりに</h3>
+              <div class="product-note">シングル</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥1,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="forest" data-id="ofm-single-11" data-title="A Day After Noon" data-artist="One Forest Melody" data-price="1200" data-cover="cover-ofm" style="--art-a:#8bc7cb;--art-b:#3a536d">
+            <div class="cover cover-ofm">
+              <img class="product-jacket" src="image/aday.jpg" alt="A Day After Noonのジャケット" loading="lazy">
+              <span class="cover-label">SINGLE</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">One Forest Melody · SINGLE</div>
+              <h3 class="product-name">A Day After Noon</h3>
+              <div class="product-note">シングル</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥1,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="forest" data-id="ofm-single-12" data-title="声〜いつか届く日まで〜" data-artist="One Forest Melody" data-price="1200" data-cover="cover-ofm" style="--art-a:#a688c4;--art-b:#4a355e">
+            <div class="cover cover-ofm">
+              <img class="product-jacket" src="image/koe.jpg" alt="声〜いつか届く日まで〜のジャケット" loading="lazy">
+              <span class="cover-label">SINGLE</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">One Forest Melody · SINGLE</div>
+              <h3 class="product-name">声〜いつか届く日まで〜</h3>
+              <div class="product-note">シングル</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥1,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="forest" data-id="ofm-album" data-title="One Forest Melody" data-artist="One Forest Melody" data-price="2200" data-cover="cover-ofm" style="--art-a:#d6b980;--art-b:#3b685e">
+            <div class="cover cover-ofm">
+              <img class="product-jacket" src="image/albam1.png" alt="One Forest Melodyのジャケット" loading="lazy">
+              <span class="cover-label">ALBUM</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">One Forest Melody</div>
+              <h3 class="product-name">One Forest Melody</h3>
+              <div class="product-note">アルバム</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥2,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="neon" data-id="neon-single-01" data-title="DIGITAL⭐︎HEARTBREAKER" data-artist="NEON CIRCUIT" data-price="1200" data-cover="cover-neon" style="--art-a:#ff5d79;--art-b:#34234e">
+            <div class="cover cover-neon">
+              <img class="product-jacket" src="image/digital.jpg" alt="DIGITAL⭐︎HEARTBREAKERのジャケット" loading="lazy">
+              <span class="cover-label">SINGLE</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">NEON CIRCUIT · SINGLE</div>
+              <h3 class="product-name">DIGITAL⭐︎HEARTBREAKER</h3>
+              <div class="product-note">シングル</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥1,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="neon" data-id="neon-single-02" data-title="SYNC LOVE" data-artist="NEON CIRCUIT" data-price="1200" data-cover="cover-neon" style="--art-a:#ff8ca2;--art-b:#592b64">
+            <div class="cover cover-neon">
+              <img class="product-jacket" src="image/sync.jpg" alt="SYNC LOVEのジャケット" loading="lazy">
+              <span class="cover-label">SINGLE</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">NEON CIRCUIT · SINGLE</div>
+              <h3 class="product-name">SYNC LOVE</h3>
+              <div class="product-note">シングル</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥1,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="neon" data-id="neon-single-03" data-title="UNKNOWN DISTRICT" data-artist="NEON CIRCUIT" data-price="1200" data-cover="cover-neon" style="--art-a:#6c7be8;--art-b:#202743">
+            <div class="cover cover-neon">
+              <img class="product-jacket" src="image/unknown.jpg" alt="UNKNOWN DISTRICTのジャケット" loading="lazy">
+              <span class="cover-label">SINGLE</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">NEON CIRCUIT · SINGLE</div>
+              <h3 class="product-name">UNKNOWN DISTRICT</h3>
+              <div class="product-note">シングル</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥1,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="neon" data-id="neon-single-04" data-title="Mirage Night" data-artist="NEON CIRCUIT" data-price="1200" data-cover="cover-neon" style="--art-a:#cf75d1;--art-b:#382653">
+            <div class="cover cover-neon">
+              <img class="product-jacket" src="image/mirage.jpg" alt="Mirage Nightのジャケット" loading="lazy">
+              <span class="cover-label">SINGLE</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">NEON CIRCUIT · SINGLE</div>
+              <h3 class="product-name">Mirage Night</h3>
+              <div class="product-note">シングル</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥1,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="neon" data-id="neon-single-05" data-title="Echo in Neon" data-artist="NEON CIRCUIT" data-price="1200" data-cover="cover-neon" style="--art-a:#ff6e94;--art-b:#243a58">
+            <div class="cover cover-neon">
+              <img class="product-jacket" src="image/echo.jpg" alt="Echo in Neonのジャケット" loading="lazy">
+              <span class="cover-label">SINGLE</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">NEON CIRCUIT · SINGLE</div>
+              <h3 class="product-name">Echo in Neon</h3>
+              <div class="product-note">シングル</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥1,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="neon" data-id="neon-single-06" data-title="Lunar Signal" data-artist="NEON CIRCUIT" data-price="1200" data-cover="cover-neon" style="--art-a:#9291ff;--art-b:#281f4e">
+            <div class="cover cover-neon">
+              <img class="product-jacket" src="image/luna.jpg" alt="Lunar Signalのジャケット" loading="lazy">
+              <span class="cover-label">SINGLE</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">NEON CIRCUIT · SINGLE</div>
+              <h3 class="product-name">Lunar Signal</h3>
+              <div class="product-note">シングル</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥1,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="neon" data-id="neon-single-07" data-title="City Lights" data-artist="NEON CIRCUIT" data-price="1200" data-cover="cover-neon" style="--art-a:#49c7d1;--art-b:#24425a">
+            <div class="cover cover-neon">
+              <img class="product-jacket" src="image/citylights.jpg" alt="City Lightsのジャケット" loading="lazy">
+              <span class="cover-label">SINGLE</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">NEON CIRCUIT · SINGLE</div>
+              <h3 class="product-name">City Lights</h3>
+              <div class="product-note">シングル</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥1,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="neon" data-id="neon-single-08" data-title="No! Gill!" data-artist="NEON CIRCUIT" data-price="1200" data-cover="cover-neon" style="--art-a:#e27b57;--art-b:#492d55">
+            <div class="cover cover-neon">
+              <img class="product-jacket" src="image/gill.jpg" alt="No! Gill!のジャケット" loading="lazy">
+              <span class="cover-label">SINGLE</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">NEON CIRCUIT · SINGLE</div>
+              <h3 class="product-name">No! Gill!</h3>
+              <div class="product-note">シングル</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥1,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="neon" data-id="neon-single-09" data-title="雨がいつかやむなら..." data-artist="NEON CIRCUIT" data-price="1200" data-cover="cover-neon" style="--art-a:#879ce2;--art-b:#293758">
+            <div class="cover cover-neon">
+              <img class="product-jacket" src="image/ame.jpg" alt="雨がいつかやむなら...のジャケット" loading="lazy">
+              <span class="cover-label">SINGLE</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">NEON CIRCUIT · SINGLE</div>
+              <h3 class="product-name">雨がいつかやむなら...</h3>
+              <div class="product-note">シングル</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥1,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="neon" data-id="neon-album" data-title="NEON CIRCUIT" data-artist="NEON CIRCUIT" data-price="2200" data-cover="cover-neon" style="--art-a:#fb5369;--art-b:#252746">
+            <div class="cover cover-neon">
+              <img class="product-jacket" src="image/albam.png" alt="NEON CIRCUITのジャケット" loading="lazy">
+              <span class="cover-label">ALBUM</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">NEON CIRCUIT</div>
+              <h3 class="product-name">NEON CIRCUIT</h3>
+              <div class="product-note">アルバム</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥2,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="collab" data-id="collab-fairy-tales" data-title="Fairy Tales" data-artist="NEON CIRCUIT×ONE FOREST MELODY" data-price="2200" data-cover="cover-collab" style="--art-a:#b08dd8;--art-b:#39466f">
+            <div class="cover cover-collab">
+              <img class="product-jacket" src="image/fairytales.png" alt="Fairy Talesのジャケット" loading="lazy">
+              <span class="cover-label">CONCEPT ALBUM</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">NEON CIRCUIT×ONE FOREST MELODY</div>
+              <h3 class="product-name">Fairy Tales</h3>
+              <div class="product-note">コンセプトアルバム</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥2,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="collab" data-id="collab-library" data-title="LIBRARY" data-artist="NEON CIRCUIT×ONE FOREST MELODY" data-price="2200" data-cover="cover-collab" style="--art-a:#d3b46f;--art-b:#293447">
+            <div class="cover cover-collab">
+              <img class="product-jacket" src="image/library.jpg" alt="LIBRARYのジャケット" loading="lazy">
+              <span class="cover-label">CONCEPT ALBUM</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">NEON CIRCUIT×ONE FOREST MELODY</div>
+              <h3 class="product-name">LIBRARY</h3>
+              <div class="product-note">コンセプトアルバム</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥2,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="collab" data-id="collab-four-seasons" data-title="FOUR SEASONS" data-artist="NEON CIRCUIT×ONE FOREST MELODY" data-price="2200" data-cover="cover-collab" style="--art-a:#84c9b0;--art-b:#df8c9a">
+            <div class="cover cover-collab">
+              <img class="product-jacket" src="image/season.jpg" alt="FOUR SEASONSのジャケット" loading="lazy">
+              <span class="cover-label">CONCEPT ALBUM</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">NEON CIRCUIT×ONE FOREST MELODY</div>
+              <h3 class="product-name">FOUR SEASONS</h3>
+              <div class="product-note">コンセプトアルバム</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥2,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="collab" data-id="city-tokyo" data-title="City of TOKYO" data-artist="NEON CIRCUIT×ONE FOREST MELODY" data-price="2200" data-cover="cover-tokyo">
+            <div class="cover cover-tokyo">
+              <img class="product-jacket" src="image/cityoftokyo.png" alt="City of TOKYOのジャケット" loading="lazy">
+              <span class="cover-label">CONCEPT ALBUM</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">NEON CIRCUIT×ONE FOREST MELODY</div>
+              <h3 class="product-name">City of TOKYO</h3>
+              <div class="product-note">コンセプトアルバム</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥2,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="collab" data-id="collab-find-my-place" data-title="FIND MY PLACE" data-artist="NEON CIRCUIT×ONE FOREST MELODY" data-price="2200" data-cover="cover-collab" style="--art-a:#8ab8d8;--art-b:#d58f73">
+            <div class="cover cover-collab">
+              <img class="product-jacket" src="image/findmyplace.png" alt="FIND MY PLACEのジャケット" loading="lazy">
+              <span class="cover-label">CONCEPT ALBUM</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">NEON CIRCUIT×ONE FOREST MELODY</div>
+              <h3 class="product-name">FIND MY PLACE</h3>
+              <div class="product-note">コンセプトアルバム</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥2,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="collab" data-id="collab-halloween-concept" data-title="Halloween Night" data-artist="NEON CIRCUIT×ONE FOREST MELODY" data-price="2200" data-cover="cover-collab" style="--art-a:#f19043;--art-b:#422955">
+            <div class="cover cover-collab">
+              <img class="product-jacket" src="image/halloween.png" alt="Halloween Nightのジャケット" loading="lazy">
+              <span class="cover-label">CONCEPT ALBUM</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">NEON CIRCUIT×ONE FOREST MELODY</div>
+              <h3 class="product-name">Halloween Night</h3>
+              <div class="product-note">コンセプトアルバム</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥2,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="collab" data-id="collab-time-loveletter" data-title="何億光年〜Time of Love letter〜" data-artist="NEON CIRCUIT×ONE FOREST MELODY" data-price="2200" data-cover="cover-collab" style="--art-a:#8f9ed8;--art-b:#33496b">
+            <div class="cover cover-collab">
+              <img class="product-jacket" src="image/kounen.jpg" alt="何億光年〜Time of Love letter〜のジャケット" loading="lazy">
+              <span class="cover-label">CONCEPT ALBUM</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">NEON CIRCUIT×ONE FOREST MELODY</div>
+              <h3 class="product-name">何億光年〜Time of Love letter〜</h3>
+              <div class="product-note">コンセプトアルバム</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥2,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+          <article class="product" data-group="collab" data-id="quiet-tomorrow" data-title="静かな明日へ" data-artist="NEON CIRCUIT×ONE FOREST MELODY" data-price="1200" data-cover="cover-collab">
+            <div class="cover cover-collab">
+              <img class="product-jacket" src="image/quiet-tomorrow.jpg" alt="静かな明日へのジャケット" loading="lazy">
+              <span class="cover-label">COLLABORATION</span>
+            </div>
+            <div class="product-info">
+              <div class="product-artist">NEON CIRCUIT×ONE FOREST MELODY</div>
+              <h3 class="product-name">静かな明日へ</h3>
+              <div class="product-note">二つの歌声が重なるコラボレーション</div>
+              <div class="product-bottom">
+                <div class="price">
+                  ¥1,200 <small>（デモ価格）</small>
+                </div>
+                <button class="add">カートに追加</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="wrap story" id="artists">
+        <article class="story-card">
+          <span>01 / ELECTRIC &amp; BOLD</span>
+          <h3>NEON CIRCUIT</h3>
+          <p>サイバーでダークな世界を駆け抜ける5人組。赤、青、黄、緑、紫。それぞれの色が重なって、ネオンの街を照らす。</p>
+        </article>
+        <article class="story-card">
+          <span>02 / SOFT &amp; BITTERSWEET</span>
+          <h3>One Forest Melody</h3>
+          <p>甘く柔らかく、少し切ない音楽を届ける7人組。物語や季節、旅の景色を歌にして、聴く人の心にそっと寄り添う。</p>
+        </article>
+      </section>
+      <section class="wrap" id="about" style="padding-bottom:44px">
+        <div class="eyebrow">ABOUT THIS STORE</div>
+        <p style="font-size:12px;line-height:1.9;color:#adb3c2;max-width:700px">PIPELINE MUSIC STOREは、オリジナル音楽プロジェクトの世界観を紹介するポートフォリオ用ECサイトです。商品画像・価格はデモ用の表現です。カート操作と注文完了画面を体験できますが、決済や個人情報の入力・送信はありません。</p>
+      </section>
+    </main>
+    <footer class="wrap footer">
+      <span>© PIPELINE MUSIC STORE</span><span>MADE WITH MUSIC AND CODE</span>
+    </footer>
+    <div class="overlay" id="overlay"></div>
+    <aside class="drawer" id="drawer" aria-label="ショッピングカート">
+      <div class="drawer-head">
+        <h2>YOUR BAG</h2>
+        <button class="close" id="closeCart" aria-label="閉じる">×</button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-total">
+        <div class="total-line">
+          <span>合計（デモ価格）</span><strong id="total">¥0</strong>
+        </div>
+        <button class="checkout" id="checkout" disabled>注文体験を進める</button>
+      </div>
+    </aside>
+    <div class="modal" id="modal">
+      <div class="modal-box">
+        <div class="eyebrow">ORDER DEMO</div>
+        <h2>ご注文ありがとうございます。</h2>
+        <p>これはポートフォリオ用の注文体験です。決済や注文情報の送信は行われていません。</p>
+        <button id="finish">ショップに戻る</button>
+      </div>
+    </div>
+    <div class="toast" id="toast">カートに追加しました</div>
+    <script src="pipelinemusic.js" defer></script>
+  </body>
+</html>
