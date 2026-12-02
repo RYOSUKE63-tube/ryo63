@@ -2,7 +2,7 @@ const tracks=[
  {no:'01',audio:'music/depa.mp3',title:'Departures',time:'4:56',type:'station',place:'DEPARTURE / THE FIRST STEP',story:'見知らぬ世界へ向けて、旅の最初の一歩を踏み出す。',destination:'駅から旅立つ'},
  {no:'02',audio:'music/esq.mp3',title:'ESCAPE!',time:'3:51',type:'station',place:'ESCAPE / TO THE FUTURE',story:'いつもの景色を抜け出して、まだ知らない自由へ。',destination:'日常の向こうへ'},
  {no:'03',audio:'music/toki.mp3',title:'時の彼方へ ～time goes on～',time:'5:05',type:'station',place:'TIMELESS / THROUGH TIME',story:'移り変わる時間の中で、大切な想いを探す旅。',destination:'時を越えて'},
- {no:'04',audio:'music/silk3.mp3',title:'Silk Road Love',time:'3:45',type:'station',place:'SILK ROAD / EASTBOUND',story:'遠い土地へ続く道で、景色と心が出会う。',destination:'シルクロード'},
+ {no:'04',audio:'music/silk10.mp3',title:'Silk Road Love',time:'3:45',type:'station',place:'SILK ROAD / EASTBOUND',story:'遠い土地へ続く道で、景色と心が出会う。',destination:'シルクロード'},
  {no:'05',audio:'music/manpuku.mp3',title:'万福飯店',time:'3:24',type:'station',place:'YOKOHAMA CHINATOWN / MANPUKU',story:'横浜中華街の食卓に立ち寄る、旅のあたたかなひと休み。',destination:'横浜中華街'},
  {no:'06',audio:'music/natsuhe.mp3',title:'終わらない夏へ',time:'3:54',type:'station',place:'ENDLESS SUMMER / SOUTHBOUND',story:'夏の風を追いかけて、次の季節へ走り出す。',destination:'終わらない夏'},
  {no:'07',audio:'music/nankuru.mp3',title:'なんくる',time:'4:31',type:'airport',place:'OKA / OKINAWA',story:'島の空と風に包まれて、心をほどくひととき。',destination:'沖縄'},
