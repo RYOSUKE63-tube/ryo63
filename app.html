@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#173c32">
+  <meta name="description" content="架空の一般店舗向け、開店・営業中・閉店チェックアプリのポートフォリオデモです。">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/app-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/app.css">
+  <title>mise note | 店舗チェック</title>
+</head>
+<body>
+  <div class="demo-ribbon">
+    <span class="demo-ribbon-mark" aria-hidden="true">P</span>
+    <span><strong>PIPELINE PORTFOLIO DEMO</strong><small>架空店舗向けのサンプルアプリです</small></span>
+  </div>
+
+  <header class="app-header">
+    <a class="brand" href="#home" data-view="home" aria-label="今日の進捗へ">
+      <span class="brand-symbol" aria-hidden="true">m</span>
+      <span class="brand-copy"><strong>mise note</strong><small>SHOP CHECKLIST</small></span>
+    </a>
+    <button class="reset-button" id="reset-today" type="button">
+      <span aria-hidden="true">↺</span> 今日をリセット
+    </button>
+  </header>
+
+  <main id="app-main" class="app-main" tabindex="-1"></main>
+
+  <nav id="bottom-nav" class="bottom-nav" aria-label="画面の切り替え">
+    <button class="nav-item" type="button" data-view="home">
+      <span class="nav-icon nav-home" aria-hidden="true"></span><span>今日</span>
+    </button>
+    <button class="nav-item" type="button" data-view="open">
+      <span class="nav-icon nav-open" aria-hidden="true"></span><span>開店</span>
+    </button>
+    <button class="nav-item" type="button" data-view="during">
+      <span class="nav-icon nav-during" aria-hidden="true"></span><span>営業中</span>
+    </button>
+    <button class="nav-item" type="button" data-view="close">
+      <span class="nav-icon nav-close" aria-hidden="true"></span><span>閉店</span>
+    </button>
+  </nav>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div id="modal-backdrop" class="modal-backdrop" hidden>
+    <section class="confirm-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-copy">
+      <div class="modal-icon" aria-hidden="true">↺</div>
+      <p class="modal-eyebrow">TODAY'S CHECKLIST</p>
+      <h2 id="modal-title">今日の進捗をリセットしますか？</h2>
+      <p id="modal-copy">今日チェックした項目をすべて未完了に戻します。前日までの記録には影響しません。</p>
+      <div class="modal-actions">
+        <button id="cancel-reset" class="button-secondary" type="button">キャンセル</button>
+        <button id="confirm-reset" class="button-danger" type="button">リセットする</button>
+      </div>
+    </section>
+  </div>
+
+  <noscript>このアプリを使うには、ブラウザーのJavaScriptを有効にしてください。</noscript>
+  <script src="app.js"></script>
+</body>
+</html>
