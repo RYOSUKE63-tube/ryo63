@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f4f0">
+  <meta name="description" content="複数ブランドのファッションアイテムを探して、カートとデモ注文を試せるポートフォリオ用マーケットです。">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <title>THREADS — Fashion Market</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="announcement">SPRING / SUMMER 2026　新作アイテムが続々入荷</div>
+  <header class="site-header">
+    <button class="icon-btn mobile-menu" aria-label="メニュー">☰</button>
+    <a class="wordmark" href="#top">THREADS<span> MARKET</span></a>
+    <nav class="main-nav" aria-label="メインナビゲーション">
+      <a href="#catalog" data-nav="ALL">ALL</a><a href="#catalog" data-nav="WOMEN">WOMEN</a><a href="#catalog" data-nav="MEN">MEN</a><a href="#catalog" data-nav="GOODS">GOODS</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn search-toggle" aria-label="検索">⌕</button>
+      <button class="icon-btn account-btn" aria-label="マイページ">♙</button>
+      <button class="icon-btn cart-open" aria-label="カート">♧<i id="cart-count">0</i></button>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">CURATED STYLE, EVERY DAY</p><h1>着たい服から、<br>今日を変える。</h1><p>お気に入りのブランドも、まだ知らない一着も。<br>自分らしいスタイルに出会うファッションマーケット。</p><a class="button button-dark" href="#catalog">商品を見る <span>↗</span></a></div>
+      <div class="hero-image" role="img" aria-label="春のファッションスタイル"><div class="hero-stamp">NEW<br>SEASON</div></div>
+      <div class="hero-index">01 <span>/</span> 03</div>
+    </section>
+
+    <section class="category-strip" aria-label="カテゴリ">
+      <button class="category-chip active" data-category="ALL"><span>✳</span>すべて</button><button class="category-chip" data-category="WOMEN"><span>◌</span>レディース</button><button class="category-chip" data-category="MEN"><span>◒</span>メンズ</button><button class="category-chip" data-category="GOODS"><span>◇</span>バッグ・小物</button><button class="category-chip" data-category="SHOES"><span>⌑</span>シューズ</button>
+    </section>
+
+    <section class="catalog section-wrap" id="catalog">
+      <div class="section-heading"><div><p class="eyebrow">FIND YOUR FAVORITE</p><h2>今週のおすすめ</h2></div><p class="result-count"><span id="result-count">8</span> ITEMS</p></div>
+      <div class="toolbar"><div class="filters"><label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="商品・ブランドを検索"></label><select id="size-filter" aria-label="サイズ"><option value="">サイズ</option><option>S</option><option>M</option><option>L</option><option>FREE</option></select><select id="price-filter" aria-label="価格帯"><option value="">価格帯</option><option value="5000">〜¥5,000</option><option value="10000">〜¥10,000</option><option value="20000">〜¥20,000</option></select></div><select id="sort" aria-label="並び順"><option value="featured">おすすめ順</option><option value="low">価格が安い順</option><option value="high">価格が高い順</option></select></div>
+      <div class="product-grid" id="product-grid"></div>
+      <button class="load-more" id="load-more">MORE ITEMS　＋</button>
+    </section>
+
+    <section class="brand-banner"><div><p class="eyebrow">DISCOVER NEW LABELS</p><h2>次のお気に入りを、<br>見つけよう。</h2><p>ここでしか出会えない、個性豊かなブランドたち。</p><a href="#catalog" class="text-link">ブランドから探す　↗</a></div><div class="brand-tile"><span>FEATURED LABEL</span><b>nōva<br>studio</b><small>Quietly, beautifully.</small></div></section>
+    <section class="newsletter"><p class="eyebrow">STAY IN THE LOOP</p><h2>新しいスタイルを、いち早く。</h2><p>新着アイテムや限定企画のお知らせをお届けします。</p><form id="newsletter-form"><input type="email" placeholder="メールアドレス" required><button type="submit">登録する　→</button></form><small>デモ画面です。入力内容は送信されません。</small></section>
+  </main>
+  <footer><a class="wordmark" href="#top">THREADS<span> MARKET</span></a><p>PORTFOLIO DEMO　架空のファッションマーケット</p><p>© 2026 THREADS MARKET</p></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="ショッピングカート" aria-hidden="true"><div class="drawer-head"><h2>YOUR BAG <span id="drawer-count">0 items</span></h2><button class="close-btn" data-close>×</button></div><div id="cart-items" class="cart-items"></div><div class="cart-footer"><div class="subtotal"><span>小計</span><b id="subtotal">¥0</b></div><p>送料はご注文手続き時に表示されます。</p><button id="checkout" class="button button-dark full" disabled>注文手続きへ　→</button><small>デモ注文です。決済・注文情報の送信は行いません。</small></div></aside>
+  <section class="modal" id="product-modal" aria-hidden="true"><button class="close-btn modal-close" data-close>×</button><div id="product-detail"></div></section>
+  <section class="modal checkout-modal" id="checkout-modal" aria-hidden="true"><button class="close-btn modal-close" data-close>×</button><div id="checkout-content"></div></section>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
