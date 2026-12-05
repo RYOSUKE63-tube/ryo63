@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>下北澤 / TOKYO-CITY</title>
+  <link rel="preload" as="image" href="shimokitazawa_turn.jpg" />
 
   <style>
     * { box-sizing: border-box; }
@@ -49,14 +50,28 @@
         linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.8)),
         url("shimokitazawa.jpg") center/cover;
       border: 1px solid rgba(255,70,70,.3);
-      transition: .4s;
+      transition: filter .5s ease;
     }
 
-    .hero.turn {
+    .turn-frame {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
       background:
         linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.85)),
         url("shimokitazawa_turn.jpg") center/cover;
+      opacity: 0;
+      transform: scale(1.04);
+      transition: opacity .7s ease, transform 1.2s ease;
+      pointer-events: none;
     }
+
+    .hero > :not(.turn-frame) {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero.turn .turn-frame { opacity: 1; transform: scale(1); }
 
     .hero h1 {
       font-size: clamp(38px,8vw,70px);
@@ -86,6 +101,7 @@
       opacity: 0;
       transition: .8s;
       z-index: 40;
+      pointer-events: none;
     }
 
     .fade-overlay.active { opacity: 1; }
@@ -103,6 +119,7 @@
   </div>
 
   <section class="hero" id="hero">
+    <div class="turn-frame" aria-hidden="true"></div>
     <h1>下北澤</h1>
     <p id="heroText">
       境界層で観測干渉が発生しています。<br>
@@ -190,11 +207,11 @@ function start(){
 
   setTimeout(()=>{
     fadeOverlay.classList.add("active");
-  }, 2800);
+  }, 4200);
 
   setTimeout(()=>{
     location.href = "uratokyo.html";
-  }, 3800);
+  }, 5200);
 }
 
 enterButton.onclick = start;
