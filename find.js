@@ -12,7 +12,7 @@ const tracks=[
  {no:'11',audio:'music/der.mp3',title:'Dear Sky',time:'4:42',type:'airport',place:'LON / LONDON',story:'遠い空へ手紙を送るように、想いを歌にのせて。',destination:'ロンドン'},
  {no:'12',audio:'music/tabibito.mp3',title:'旅人',time:'5:08',type:'airport',place:'BCN / BARCELONA',story:'出会いと景色を胸に、帰る場所へ向かう旅人。',destination:'バルセロナ'},
  {no:'13',audio:'music/mehome.mp3',title:'MY HOME PLACE',time:'5:02',type:'airport',place:'HOME / ARRIVAL',story:'長い旅の終着点。探していた自分の居場所にたどり着く。',destination:'MY HOME PLACE'},
- {no:'14',audio:'music/place.mp3',title:'MY HOME PLACE ～Ballad Version～',time:'5:26',type:'bonus',place:'SPECIAL FLIGHT / RETURN TO DEPARTURES',story:'旅の景色を振り返る特別便。最後の余韻が、また最初の一歩へつながる。',destination:'BONUS TRACK'}
+ {no:'14',audio:'music/myhome.mp3',title:'MY HOME PLACE ～Ballad Version～',time:'5:26',type:'bonus',place:'SPECIAL FLIGHT / RETURN TO DEPARTURES',story:'旅の景色を振り返る特別便。最後の余韻が、また最初の一歩へつながる。',destination:'BONUS TRACK'}
 ];
 const list=document.querySelector('#track-list');
 function renderTracks(filter){
@@ -46,11 +46,11 @@ function openTrack(track){
  document.querySelector('.dialog-description').textContent=track.story;
  document.querySelector('.dialog-stamp span').textContent=track.destination;
  dialogAudio.pause();
+ audioStatus.textContent='音源を読み込んでいます。';
+ dialogAudio.oncanplay=()=>{audioStatus.textContent='再生できます。'};
+ dialogAudio.onerror=()=>{audioStatus.textContent='音源を読み込めませんでした。'};
  dialogAudio.src=track.audio;
  dialogAudio.load();
- audioStatus.textContent='音源を再生するには、'+track.audio+' にMP3ファイルを置いてください。';
- dialogAudio.oncanplay=()=>{audioStatus.textContent='再生できます。'};
- dialogAudio.onerror=()=>{audioStatus.textContent='音源を読み込めません。'+track.audio+' にMP3ファイルを置いてください。'};
  dialog.showModal();
 }
 renderTracks('all');
@@ -59,8 +59,3 @@ document.querySelectorAll('.route-tab').forEach(button=>button.addEventListener(
  button.classList.add('active');button.setAttribute('aria-selected','true');renderTracks(button.dataset.filter);
 }));
 document.querySelector('.dialog-close').addEventListener('click',()=>dialog.close());
-dialog.addEventListener('close',()=>{dialogAudio.pause();dialogAudio.currentTime=0});
-document.querySelector('.track-dialog').addEventListener('click',e=>{if(e.target===e.currentTarget)e.currentTarget.close()});
-const toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('.main-nav');
-toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open))});
-nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false')}));
