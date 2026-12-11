@@ -6,7 +6,6 @@ exclude:
   - music/ggp.mp3
   - music/gumikoi.mp3
   - music/midoku.mp3
-  - music/myhome.mp3
   - music/owaranai.mp3
   - music/prologue.mp3
   - music/sakura.mp3
@@ -16,3 +15,4 @@ exclude:
   - music/tatara.mp3
   - music/tppin.mp3
   - music/your.mp3
+
