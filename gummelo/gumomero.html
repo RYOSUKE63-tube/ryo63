@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>GUMMELO SPECIAL LIVE</title>
+
+  <link
+    rel="stylesheet"
+    href="css/gumimero.css"
+  >
+</head>
+
+
+<body>
+
+  <main class="site">
+
+
+    <!-- ========================================
+                  OPENING SCREEN
+    ========================================= -->
+
+    <section
+      class="screen opening-screen"
+      id="opening"
+    >
+
+      <div class="opening-glow"></div>
+
+      <p class="event-date">
+        9.3 GUMMY DAY
+      </p>
+
+      <h1 class="logo">
+        GUMMELO
+      </h1>
+
+      <p class="logo-ja">
+        グミメロ
+      </p>
+
+      <p class="special-live">
+        SPECIAL LIVE
+      </p>
+
+      <p class="opening-message">
+        推しグミと一緒に、<br>
+        グミメロの曲を楽しもう！
+      </p>
+
+      <button
+        class="live-start-button"
+        id="startButton"
+        type="button"
+      >
+        ▶ LIVE START
+      </button>
+
+      <p class="headphone-message">
+        🎧 イヤホン推奨
+      </p>
+
+    </section>
+
+
+
+    <!-- ========================================
+                    LIVE SCREEN
+    ========================================= -->
+
+    <section
+      class="screen live-screen"
+      id="liveScreen"
+    >
+
+
+      <div class="live-header">
+
+        <div>
+
+          <p class="live-small">
+            9.3 GUMMY DAY
+          </p>
+
+          <h2>
+            GUMMELO SPECIAL LIVE
+          </h2>
+
+        </div>
+
+
+        <div
+          class="live-status"
+          id="liveStatus"
+        >
+          ● LIVE
+        </div>
+
+      </div>
+
+
+
+      <!-- ========================================
+                    STAGE IMAGE
+      ========================================= -->
+
+      <div class="stage-frame">
+
+        <img
+          src="images/gummelo-stage.webp"
+          alt="GUMMELO SPECIAL LIVE ステージ"
+          class="stage-image"
+        >
+
+        <button
+          class="member-hotspot"
+          type="button"
+          data-member="rin"
+          data-short-name="リン"
+          aria-label="リンのプロフィールを見る"
+          style="--hotspot-x: 28.4%; --member-rgb: 255, 211, 64;"
+        ></button>
+
+        <button
+          class="member-hotspot"
+          type="button"
+          data-member="miruru"
+          data-short-name="ミルル"
+          aria-label="ミルルのプロフィールを見る"
+          style="--hotspot-x: 35.7%; --member-rgb: 62, 220, 143;"
+        ></button>
+
+        <button
+          class="member-hotspot"
+          type="button"
+          data-member="nami"
+          data-short-name="ナミ"
+          aria-label="ナミのプロフィールを見る"
+          style="--hotspot-x: 42%; --member-rgb: 69, 169, 255;"
+        ></button>
+
+        <button
+          class="member-hotspot"
+          type="button"
+          data-member="rira"
+          data-short-name="リラ"
+          aria-label="リラのプロフィールを見る"
+          style="--hotspot-x: 49.3%; --member-rgb: 255, 72, 82;"
+        ></button>
+
+        <button
+          class="member-hotspot"
+          type="button"
+          data-member="megu"
+          data-short-name="メグ"
+          aria-label="メグのプロフィールを見る"
+          style="--hotspot-x: 56.4%; --member-rgb: 174, 103, 255;"
+        ></button>
+
+        <button
+          class="member-hotspot"
+          type="button"
+          data-member="karen"
+          data-short-name="カレン"
+          aria-label="カレンのプロフィールを見る"
+          style="--hotspot-x: 63.2%; --member-rgb: 255, 145, 47;"
+        ></button>
+
+        <button
+          class="member-hotspot"
+          type="button"
+          data-member="miku"
+          data-short-name="ミク"
+          aria-label="ミクのプロフィールを見る"
+          style="--hotspot-x: 69.5%; --member-rgb: 255, 103, 190;"
+        ></button>
+
+        <div class="stage-overlay">
+
+          <div class="now-playing">
+
+            <span class="now-playing-label">
+              NOW PLAYING
+            </span>
+
+            <strong>
+              推しグミ！
+            </strong>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <p class="member-hint">
+        ステージのメンバーをタップしてプロフィールを見る
+      </p>
+
+
+
+      <!-- ========================================
+                    MUSIC INFO
+      ========================================= -->
+
+      <div class="music-info">
+
+        <div class="track-title">
+          推しグミ！
+        </div>
+
+        <div class="artist-name">
+          GUMMELO
+        </div>
+
+      </div>
+
+
+
+      <!-- ========================================
+                    PROGRESS
+      ========================================= -->
+
+      <div class="progress-area">
+
+        <div class="time-row">
+
+          <span id="currentTime">
+            0:00
+          </span>
+
+          <span id="duration">
+            0:00
+          </span>
+
+        </div>
+
+
+        <div
+          class="progress-bar"
+          id="progressBar"
+        >
+
+          <div
+            class="progress-fill"
+            id="progressFill"
+          ></div>
+
+        </div>
+
+      </div>
+
+
+
+      <!-- ========================================
+                    CONTROLS
+      ========================================= -->
+
+      <div class="controls">
+
+        <button
+          id="backButton"
+          class="sub-control"
+          type="button"
+          aria-label="10秒戻る"
+        >
+          ↶10
+        </button>
+
+
+        <button
+          id="pauseButton"
+          class="main-control"
+          type="button"
+          aria-label="一時停止"
+        >
+          ❚❚
+        </button>
+
+
+        <button
+          id="forwardButton"
+          class="sub-control"
+          type="button"
+          aria-label="10秒進む"
+        >
+          10↷
+        </button>
+
+      </div>
+
+
+
+      <p class="headphone-message live-headphone">
+        🎧 イヤホン推奨
+      </p>
+
+
+
+      <!-- ========================================
+                       AUDIO
+      ========================================= -->
+
+      <audio
+        id="liveMusic"
+        preload="metadata"
+      >
+
+        <source
+          src="music/oshigumi.mp3"
+          type="audio/mpeg"
+        >
+
+      </audio>
+
+
+    </section>
+
+
+    <!-- ========================================
+                  MEMBER PROFILE
+    ========================================= -->
+
+    <dialog
+      class="member-dialog"
+      id="memberDialog"
+      aria-labelledby="memberDialogName"
+      aria-describedby="memberDialogComment"
+    >
+
+      <div class="member-dialog-content">
+
+        <button
+          class="member-dialog-close"
+          id="memberDialogClose"
+          type="button"
+          aria-label="プロフィールを閉じる"
+        >
+          ×
+        </button>
+
+        <p class="member-dialog-label">
+          GUMMELO MEMBER
+        </p>
+
+        <img
+          class="member-dialog-portrait"
+          id="memberDialogPortrait"
+          src="images/members/rin.webp"
+          alt=""
+        >
+
+        <p class="member-dialog-color" id="memberDialogColor"></p>
+
+        <h2 id="memberDialogName"></h2>
+
+        <p class="member-dialog-comment" id="memberDialogComment"></p>
+
+        <p class="member-dialog-footer">
+          あなたの推しメンバーを見つけてね！
+        </p>
+
+      </div>
+
+    </dialog>
+
+
+
+    <!-- ========================================
+                   ENDING SCREEN
+    ========================================= -->
+
+    <section
+      class="screen ending-screen"
+      id="ending"
+    >
+
+      <p class="ending-small">
+        THANK YOU FOR LISTENING
+      </p>
+
+      <h2>
+        GUMMELO
+      </h2>
+
+      <p class="ending-ja">
+        グミメロ
+      </p>
+
+      <p class="ending-message">
+        あなたの推しグミも<br>
+        見つけてみてね！
+      </p>
+
+      <button
+        class="replay-button"
+        id="replayButton"
+        type="button"
+      >
+        ↻ もう一度聴く
+      </button>
+
+    </section>
+
+
+  </main>
+
+
+  <script src="gumimero.js"></script>
+
+</body>
+
+</html>
