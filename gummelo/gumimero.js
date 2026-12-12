@@ -363,7 +363,7 @@ const memberProfiles = {
     image: "images/members/rin.webp",
     comment: "キラキラで元気になれる！グミでみんなもハッピーになろうね☆"
   },
-  miruru: {
+  mifuru: {
     name: "ミフル",
     color: "担当カラー：グリーン",
     rgb: "62, 220, 143",
