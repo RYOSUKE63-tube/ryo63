@@ -364,10 +364,10 @@ const memberProfiles = {
     comment: "キラキラで元気になれる！グミでみんなもハッピーになろうね☆"
   },
   miruru: {
-    name: "ミルル",
+    name: "ミフル",
     color: "担当カラー：グリーン",
     rgb: "62, 220, 143",
-    image: "images/members/miruru.webp",
+    image: "images/members/mifuru.webp",
     comment: "やさしい甘さに癒される〜！グミでみんなをやさしく包みたいな☆"
   },
   nami: {
